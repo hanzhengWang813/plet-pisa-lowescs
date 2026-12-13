@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+/build/
+dist/
+*.egg-info/
+
+# PISA micro-data are never committed (OECD terms of use)
+data/*
+!data/dict_harmonize.csv
+!data/README.md
+
+# run artefacts
+outputs/*.npz
+outputs/fig/
+runs/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or the released weights, please cite the paper below."
+title: "Explainable Prediction Across Four PISA Cycles: Key Factors in Science Literacy Attainment Among Low-ESCS Students (2015-2025)"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Hanzheng
+    affiliation: "Qinghai Normal University, Xining, China"
+  - family-names: Wu
+    given-names: Qiyun
+    affiliation: "Qinghai Normal University, Xining, China"
+year: 2026
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/hanzhengWang813/plet-pisa-lowescs"
+keywords:
+  - PISA
+  - science literacy
+  - socioeconomic status
+  - piecewise linear encoding
+  - transformer
+  - SHAP
+abstract: >-
+  Code and trained weights for a piecewise-linear-encoding transformer (PLET)
+  that predicts attainment of the PISA Level 2 science threshold among low-ESCS
+  students across the 2015-2025 cycles, together with the block-wise permutation
+  Shapley attribution pipeline used to decompose its predictions.
