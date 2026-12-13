@@ -60,7 +60,8 @@ per-system attribution run that is not part of this release; its numbers are in
 ## Reproducibility notes
 
 * **The checkpoint is byte-identical to the paper run.** SHA-256 is listed in
-  `weights/SHA256SUMS`. Loading it through `plet.model.load_plet` rebuilds the
+  `weights/SHA256SUMS`; check it with `sha256sum -c weights/SHA256SUMS` from the
+  repository root. Loading it through `plet.model.load_plet` rebuilds the
   module from the tensor shapes, so no configuration file can silently mismatch.
 * **Encodings are frozen with the weights.** `weights/ple_cutpoints.npz` holds
   the 163 × 13 cut-points fitted on the training split. Inference therefore

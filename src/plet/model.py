@@ -222,7 +222,10 @@ def load_plet(weight_path, n_feat=163, n_cyc=4, bins=12, d_model=256,
     ``e_uid`` (the education-system embedding) is sized from the checkpoint, so
     the caller does not need to know how many systems the model was trained on.
     """
-    sd = torch.load(weight_path, map_location=map_location)
+    try:                                  # torch >= 2.0: refuse arbitrary pickles
+        sd = torch.load(weight_path, map_location=map_location, weights_only=True)
+    except TypeError:                     # older torch has no weights_only
+        sd = torch.load(weight_path, map_location=map_location)
     if isinstance(sd, dict) and "state_dict" in sd:
         sd = sd["state_dict"]
     cfg = dict(cfg or {})
